@@ -1,0 +1,16 @@
+﻿<Properties>
+  <MonoDevelop.Ide.Workspace />
+  <MonoDevelop.Ide.Workbench ActiveDocument="..\..\Dropbox\Unity Workspace\Wembi\Assets\Scripts\PlayscriptKinemationCont.cs">
+    <Files>
+      <File FileName="..\..\Dropbox\Unity Workspace\Wembi\Assets\Scripts\Playscript.cs" Line="17" Column="17" />
+      <File FileName="..\..\Dropbox\Unity Workspace\Wembi\Assets\Scripts\PlayscriptKinemationCont.cs" Line="34" Column="38" />
+      <File FileName="..\..\Dropbox\Unity Workspace\Wembi\Assets\Scripts\WembiGo360.cs" Line="70" Column="37" />
+      <File FileName="..\..\Dropbox\Unity Workspace\Wembi\Assets\Scripts\ScoreManager.cs" Line="38" Column="17" />
+      <File FileName="..\..\Dropbox\Unity Workspace\Wembi\Assets\Scripts\ButtonOnKlicksPLAYMODE.cs" Line="1" Column="1" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>
